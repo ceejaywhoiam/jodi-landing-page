@@ -31,6 +31,11 @@
       height: auto;
     }
 
+    #about {
+      position: absolute;
+      top: 40%;
+    }
+
     .hotspot {
       position: absolute;
       z-index: 10;
@@ -103,14 +108,17 @@
 </head>
 
 <body>
-  <main class="page" aria-label="Jodi Designed It landing page">
+  <main id="top" class="page" aria-label="Jodi Designed It landing page">
 
-    <!-- The full downloadable HTML contains the embedded artwork here. -->
     <img
       class="artwork"
-      src="data:image/jpeg;base64,[embedded image data]"
+      src="artwork.jpg"
+      width="1024"
+      height="1536"
       alt="Jodi Designed It — Quality Work at a Quick Pace. Creative design and branding landing page with links to M2EM, Auphone Maintenance LLC, and Instagram."
     >
+
+    <span id="about"></span>
 
     <a class="hotspot home" href="#top" aria-label="Home"></a>
     <a class="hotspot nav-m2em" href="https://m2em.jodidesignedit.com" aria-label="M2EM"></a>
